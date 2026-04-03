@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+Chettan+2:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../assets/main.css">
+    <link rel="stylesheet" href="../../assets/sidebar.css">
+    <link rel="stylesheet" href="../../assets/admin.css">
+    <link rel="stylesheet" href="../../assets/form.css">
+    <title>Trang quản lí danh mục</title>
+
+</head>
+<body data-page="category_management">
+    <div id="confirm-modal" class="modal">
+    <div class="modal-content">
+        <span>Bạn có chắc muốn xóa không?</span>
+        <div class="modal-actions">
+            <button id="confirm-yes">Xóa</button>
+            <button id="confirm-no">Hủy</button>
+        </div>
+    </div>
+    </div>
+    <div class="admin-page container-page">
+        <div id="admin-sidebar"></div>
+        <div>
+            <div class="admin-header standard">
+                <h3 class="admin-title">Danh mục</h3>
+            </div>
+            <div class="category-list standard">
+            </div>
+            <div class="standard">
+                <h3>Thêm danh mục</h3>
+                <form action="" name="product" novalidate>
+                    <div class="form-group">
+                        <label for="">Tên danh mục</label>
+                        <input type="text" id="category-name" class="form-control" placeholder="Nhập tên danh mục" data-required>
+                        <small class="error-msg text-danger"></small>
+
+                    </div>
+                    <button class="update-btn" id="add-category">Thêm</button>
+                </form>
+            </div>
+
+        </div>
+    </div>
+    <script src="../../assets/js/main.js"></script>
+    <script src="../../assets/js/admin.js"></script>
+    <script src="../../assets/js/validate.js"></script>
+    <script src="../../assets/js/category_management.js"></script>
+</body>
+</html> 

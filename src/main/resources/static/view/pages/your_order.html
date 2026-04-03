@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+Chettan+2:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../assets/main.css">
+    <link rel="stylesheet" href="../../assets/order.css">
+    <title>Đơn hàng của bạn</title>
+</head>
+<body>
+    <script src="../../assets/js/require_login.js"></script>
+    <div id="header"></div>
+    <div class="order standard">
+        <div class="order-tabs">
+            <span>Đơn hàng của bạn</span>
+            <button class="tab active" data-status="all">Tất cả</button>
+            <button class="tab" data-status="PENDING">Chờ xác nhận</button>
+            <button class="tab" data-status="WAIT_SHIPMENT">Chờ vận chuyển</button>
+            <button class="tab" data-status="SHIPPING">Đang vận chuyển</button>
+            <button class="tab" data-status="COMPLETED">Đã hoàn tất</button>
+            <button class="tab" data-status="CANCELLED">Đã hủy</button>
+        </div>
+        <div class="order-list">
+            
+        </div>
+    </div>
+    <div id="footer"></div>
+    <script src="../../assets/js/main.js"></script>
+    <script src="../../assets/js/order.js"></script>
+</body>
+</html>

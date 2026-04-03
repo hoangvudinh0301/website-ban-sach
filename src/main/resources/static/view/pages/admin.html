@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+Chettan+2:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../assets/main.css">
+    <link rel="stylesheet" href="../../assets/sidebar.css">
+    <link rel="stylesheet" href="../../assets/admin.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <title>Trang quản trị</title>
+
+</head>
+<body data-page="admin">
+    <div class="admin-page container-page">
+        <div id="admin-sidebar"></div>
+        <div>
+            <div class="admin-header standard">
+                <h3>Tổng quan</h3>
+            </div>
+            <div class="stats standard">
+                <div class="card orders">
+                    <h3>Đơn hàng</h3>
+                    <p id="total-orders">0</p>
+                </div>
+
+                <div class="card pending">
+                    <h3>Đơn hàng mới</h3>
+                    <p id="new-orders">0</p>
+                </div>
+
+                <div class="card admin-only products">
+                    <h3>Sản phẩm</h3>
+                    <p id="total-products">0</p>
+                </div>
+    
+                <div class="card admin-only categories">
+                    <h3>Danh mục</h3>
+                    <p id="total-categories">0</p>
+                </div>
+    
+                <div class="card admin-only staff">
+                    <h3>Nhân viên</h3>
+                    <p id="total-staff">0</p>
+                </div>
+    
+                <div class="card admin-only customer">
+                    <h3>Khách hàng</h3>
+                    <p id="total-customers">0</p>
+                </div>
+
+                <div class="card admin-only user">
+                    <h3>Người dùng</h3>
+                    <p id="total-users">0</p>
+                </div>
+
+                <div class="card admin-only revenue">
+                    <h3>Doanh thu</h3>
+                    <p id="total-revenue">0</p>
+                </div>
+            </div>
+            <div class="revenue-box standard">
+                <h3>Doanh thu theo tháng</h3>
+
+                <div class="year-select">
+                    <input type="number" id="yearInput" value="2026">
+                    <button onclick="loadRevenue()">Xem</button>
+                </div>
+
+                <canvas id="revenueChart"></canvas>
+            </div>
+        </div>
+    </div>
+    <script src="../../assets/js/main.js"></script>
+    <script src="../../assets/js/admin.js"></script>
+</body>
+</html>

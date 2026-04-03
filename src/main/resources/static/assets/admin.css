@@ -1,0 +1,325 @@
+.admin-page {
+    display: grid;
+    grid-template-columns: 260px 1fr;
+    gap: 20px
+}
+.admin-header {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    align-items: center;
+}
+.search input{
+    border: 1px solid black;
+    border-right: none;
+    border-radius: 6px 0 0 6px;
+}
+.search button {
+    border: 1px solid black;
+    border-left: none;
+    border-radius: 0 6px 6px 0;
+    padding-right: 20px;
+}
+.btn-add {
+    background: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.btn-modify, .btn-remove {
+    background-color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+.btn-modify:hover, .btn-remove:hover {
+    color: var(--primary-color);
+}
+.btn-add:hover {
+    opacity: 0.85;
+}
+.product-header, .category-header, .order-header, .employee-header, .review-header{
+    font-weight: 600;
+    display: grid;
+    grid-template-columns: 40px 150px 150px 150px 150px 150px 50px 50px;
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #ccc;
+    gap: 20px;
+}
+.item, .category, .order, .publisher, .employee, .review{
+    display: grid;
+    grid-template-columns: 40px 150px 150px 150px 150px 150px 50px 50px;
+    gap: 20px;
+    padding: 10px 0;
+    border-bottom: 1px solid #ccc;
+    align-items: center;
+}
+.book-img {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.book-img img {
+    width: 100px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+.category-header {
+    grid-template-columns: 100px 200px 200px 50px 100px;
+}
+.publisher-header {
+    grid-template-columns: 100px 200px 50px 50px;
+}
+.category {
+    grid-template-columns: 100px 200px 200px 50px 100px;
+
+}
+.publisher{
+    grid-template-columns: 100px 200px 50px 50px;
+}
+.order-header{
+    grid-template-columns: 50px 100px 150px 120px 150px 100px 100px;
+}
+.review-header {
+    grid-template-columns: 30px 100px 250px 100px 350px 50px;
+}
+.order{
+    grid-template-columns: 50px 100px 150px 120px 150px 100px 100px;
+}
+.employee-header {
+    grid-template-columns: 50px 150px 150px 200px 50px;
+}
+.employee {
+    grid-template-columns: 50px 150px 150px 200px 50px;
+}
+.review {    
+    grid-template-columns: 30px 100px 250px 100px 350px 50px;
+}
+#order-status {
+    padding: 8px;
+    border-radius: 6px; 
+}
+.order a {
+    text-decoration: none;
+    color: #000;
+}
+.order a:hover {
+    color: var(--primary-color);
+}
+.order-tabs {
+  text-align: center;
+  margin-bottom: 20px;
+  border-bottom: 1px solid var(--primary-color);
+}
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal.active {
+    display: flex;
+}
+
+.modal-content {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    width: 300px;
+    text-align: center;
+}
+
+.modal-actions {
+    margin-top: 15px;
+    display: flex;
+    gap: 10px;
+    justify-content: space-between;
+}
+#confirm-yes{
+    cursor: pointer;
+    padding: 8px;
+    width: 50%;
+    background-color: #ccc;
+    border: none;
+    border-radius: 6px;
+}
+#confirm-no{
+    padding: 8px;
+    width: 50%;
+    background-color: var(--primary-color);
+    border: none;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  text-align: center;
+}
+
+.card h3 {
+  font-size: 16px;
+  color: #666;
+}
+
+.card p {
+  font-size: 28px;
+  font-weight: bold;
+  margin-top: 10px;
+}
+body {
+  background: #f3f4f6;
+  font-family: Arial, sans-serif;
+}
+
+.dashboard {
+  padding: 30px;
+}
+
+.dashboard h1 {
+  margin-bottom: 25px;
+  color: #111827;
+}
+
+/* Grid */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+/* Card chung */
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.card h3 {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 10px;
+}
+.hidden {
+  display: none !important;
+}
+.card p {
+  font-size: 28px;
+  font-weight: bold;
+}
+.products {
+  border-left: 6px solid #3b82f6;
+}
+.orders {
+  border-left: 6px solid #04275f;
+}
+.user {
+  border-left: 6px solid #4b2e8f;
+}
+.categories {
+  border-left: 6px solid #10b981;
+}
+.staff {
+  border-left: 6px solid #8b5cf6;
+}
+.pending {
+  border-left: 6px solid #f97316;
+}
+.customer {
+    border-left: 6px solid #f91634;
+}
+.revenue {
+    border-left: 6px solid #16f925;
+}
+.text-danger {
+  font-size: 14px;
+  color: red;
+}
+.order-status, .pay-status {
+    appearance: none; 
+    -webkit-appearance: none;
+    -moz-appearance: none;
+
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background-color: #fff;
+    font-size: 14px;
+    font-weight: 500;
+    color: #333;
+
+    cursor: pointer;
+    transition: all 0.2s ease;
+    min-width: 120px;
+}
+
+.order-status:hover, .pay-status:hover {
+    border-color: #888;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Khi select thay đổi (focus) */
+.order-status:focus, .pay-status:focus {
+    outline: none;
+    border-color: #3b82f6; /* màu xanh sáng */
+    box-shadow: 0 0 0 2px rgba(59,130,246,0.2);
+}
+
+/* Thêm icon mũi tên */
+.order-status, .pay-status {
+    background-image: url('data:image/svg+xml;utf8,<svg fill="%23333" height="24" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M7 10l5 5 5-5z"/></svg>');
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+    background-size: 16px 16px;
+}
+/* Nút thanh toán hiện đại */
+.pay-modify {
+    padding: 4px;
+    border: none;
+    border-radius: 12px;
+    color: #fff;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    min-width: 100px;
+    text-align: center;
+}
+
+/* Đã thanh toán - xanh gradient */
+.pay-modify.paid {
+    background: linear-gradient(135deg, #22c55e, #16a34a);
+}
+
+
+/* Chưa thanh toán - đỏ gradient */
+.pay-modify.unpaid {
+    background: linear-gradient(135deg, #ef4444, #b91c1c);
+}
+

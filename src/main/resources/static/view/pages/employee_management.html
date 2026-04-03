@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+Chettan+2:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../assets/main.css">
+    <link rel="stylesheet" href="../../assets/sidebar.css">
+    <link rel="stylesheet" href="../../assets/admin.css">
+    <title>Quản trị nhân viên</title>
+
+</head>
+<body data-page="employee_management">
+    <div id="confirm-modal" class="modal">
+        <div class="modal-content">
+            <span>Bạn có chắc muốn xóa không?</span>
+            <div class="modal-actions">
+                <button id="confirm-yes">Xóa</button>
+                <button id="confirm-no">Hủy</button>
+            </div>
+        </div>
+    </div>
+    <div class="admin-page container-page">
+        <div id="admin-sidebar"></div>
+        <div>
+            <div class="admin-header standard">
+                <h3 class="admin-title">Nhân viên</h3>
+                <button class="btn-add-employee btn-add">
+                    <i class="fa-solid fa-plus"></i>
+                    Thêm nhân viên
+                </button>
+            </div>
+            <div class="employee-list standard">
+
+            </div>
+        </div>
+    </div>
+    <script src="../../assets/js/main.js"></script>
+    <script src="../../assets/js/admin.js"></script>
+    <script src="../../assets/js/employee_management.js"></script>
+    <script src="../../assets/js/add_employee.js"></script>
+</body>
+</html> 

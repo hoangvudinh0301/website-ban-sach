@@ -1,0 +1,75 @@
+.order-tabs {
+    font-weight: 700;
+    border-bottom: 1px solid #ccc;
+}
+.tab {
+  position: relative;
+  padding: 5px 20px;
+  cursor: pointer;
+  background-color: white;
+  border: none;
+  font-size: 16px;
+}
+
+.tab.active::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  transform: translateX(-50%);
+  width: 80%;
+  height: 4px;
+  background-color: var(--primary-color);
+  border-radius: 10px;
+}
+.order-product {
+  margin-top: 10px;
+  display: flex;
+  gap: 20px;
+}
+.item-img {
+  align-items: center;
+  display: flex;
+  object-fit: cover;
+}
+.item-img img {
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  height: auto;
+  width: 100px;
+}
+.order-status {
+  background-color: #cccccc60;
+  padding: 14px;
+  border-radius: 8px;
+}
+.total {
+  color: var(--primary-color);
+  font-weight: 700;
+}
+.order-card {
+  cursor: pointer;
+  margin-top: 10px;
+  width: 100%;
+}
+.order-func {
+  padding-bottom: 10px;
+  text-align: right;
+  border-bottom: 1px solid #ccc;
+}
+.btn {
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 6px;
+  border: none;
+}
+.btn.primary {
+  background-color: var(--primary-color);
+  color: white;
+}
+#rate-btn:disabled{
+  background-color: #ccc;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+

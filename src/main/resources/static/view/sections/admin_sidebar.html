@@ -1,0 +1,30 @@
+<aside class="sidebar standard">
+    <h3 style="color: var(--primary-color);">Nhà sách Đất Việt</h3>
+    <a href="admin.html" class="sidebar-item" data-page="admin">
+        Tổng quan
+    </a>
+    <div class="has-dropdown" data-page="">
+        <a class="sidebar-item menu-title" data-page="management">
+            Quản lí
+            <i class="fa-solid fa-chevron-down"></i>
+        </a>
+
+        <div class="submenu">
+            <a href="product_management.html" class="sidebar-item admin-only" data-page="product_management">Sản phẩm</a>
+            <a href="category_management.html" class="sidebar-item admin-only" data-page="category_management">Danh mục</a>
+            <a href="order_management.html" class="sidebar-item" data-page="order_management">Đơn hàng</a>
+            <a href="publisher_management.html" class="sidebar-item admin-only" data-page="publisher_management">Nhà xuất bản</a>
+            <a href="employee_management.html" class="sidebar-item admin-only" data-page="employee_management">Nhân viên</a>
+            <a href="review_management.html" class="sidebar-item admin-only" data-page="review_management">Đánh giá</a>
+        </div>
+    </div>
+    <a href="profile.html" class="sidebar-item" data-page="password">
+        Tài khoản
+    </a>
+    <button onclick="backHome()" class="logout-btn" data-page="review">
+        <i class="fa-solid fa-arrow-left"></i> Về trang sản phẩm
+    </button>
+    <button onclick="logout()" class="logout-btn">
+        <i class="fa-solid fa-right-from-bracket"> <span> Đăng xuất</span></i>
+    </button>
+</aside>

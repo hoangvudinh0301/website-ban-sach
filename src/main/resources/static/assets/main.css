@@ -1,0 +1,428 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Baloo Chettan 2', cursive;}
+    :root {
+        --primary-color: #E51212;
+        --second-color: #e5121279;
+    }
+    body {
+        background-color: rgb(243, 243, 243);
+    }
+    h3{
+    margin: 0 0 10px 0;
+}
+
+
+.container-page {
+    max-width: 1280px;
+    margin: 0 auto;
+}
+@media (max-width: 768px) {
+    .container-page {
+        width: 100%;
+    }
+}
+/* HEADER-TOP */
+.header-top a:hover{
+    text-decoration: none;
+    color: white;
+}
+.header-top {
+    height: 70px;
+    background-color: var(--primary-color);
+    display: flex;
+    align-items: center;
+    color: white;
+    gap: 20px;
+}
+.header-icons {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    margin-right: 20px;
+}
+/* manage-pages */
+@media (max-width: 768px) {
+    .manage {
+        display: none;
+    }
+    .header-icons {
+        gap: 10px;
+    }
+}
+.icon {
+    display: flex;
+    flex-direction: column;
+    color: white;
+    align-items: center;
+    text-decoration: none;
+    position: relative;
+}
+.icon i {
+    position: relative;
+    font-size: 22px;
+}
+.manage {
+    font-size: 15px;
+    margin-top: 4px;
+}
+.cart-badge, .order-badge {
+    position: absolute;
+    color: var(--primary-color);
+    border-radius: 50%;
+    font-size: 11px;
+    font-weight: bold;
+    padding: 2px 6px;
+    background-color: white;
+    top: -6px;
+    right: -10px;
+}
+/* logo */
+.logo {
+    font-size: 25px;
+    width: 300px;
+    letter-spacing: 3px;
+    text-align: center;
+}
+.logo a {
+    cursor: pointer;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+/* search */
+.search {
+    flex: 1;
+    display: flex;
+    background-color: white;
+    overflow: hidden;
+    border-radius: 4px;
+}
+.search input {
+    flex: 1;
+    padding: 8px 10px;
+    border: none;
+    outline: none;
+}
+.search button {
+    color: var(--primary-color);
+    font-size: 16px;
+    border: none;
+    margin-right: 8px;
+    background-color: white;
+    cursor: pointer;
+}
+/* HEADER_CATEGORY_MENU */
+.header-menu {
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.menu-item {
+    position: relative;
+    padding: 15px 20px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 20px;
+}
+.menu-item i {
+    font-size: 12px;
+    margin-left: 4px;
+}
+.menu-item a {
+    text-decoration: none;
+    color: black;
+}
+
+/* standard - tieu chuan cho tung section */
+.standard {
+    border-radius: 8px;
+    background-color: white;
+    padding: 20px;
+    margin-top: 10px;
+}
+/* BOOK-SECTION */
+.book-section {
+    background-color: white;
+    margin-top: 20px;
+    padding: 2px 20px;
+    border-radius: 8px;
+}
+/* TRENDING */
+.trending {
+    background-color: var(--second-color);
+}
+.product-card{
+    position: relative;
+}
+
+.top-badge{
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: #ff4d4f;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 4px 8px;
+    border-radius: 6px;
+}
+.section-title {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+.product-grid, .trending-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 10px;
+    margin-bottom: 10px;
+}
+.product-card {
+    background-color: white;
+    border: 2px solid #eee;
+    border-radius: 8px;
+    padding: 10px;
+    text-decoration: none;
+}
+.product-card:hover {
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+.product-img {
+    margin-bottom: 10px;
+    height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.product-img img {
+    max-height: 100%;
+    max-width: 100%;
+    object-fit: contain;
+    border-radius: 6px;
+}
+.product-link {
+    text-decoration: none;
+}
+.product-name {
+    height: 50px;
+    color: black;
+    font-size: 16px;
+    margin: 10px 0;
+    overflow: hidden;
+}
+.price {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.price-new {
+    color: var(--primary-color);
+    font-weight: 700;
+}
+.price-old {
+    text-decoration: line-through;
+    color: #999;
+    font-size: 13px;
+}
+.discount {
+    background-color: var(--primary-color);
+    color: white;
+    font-weight: 700;
+    padding: 2px;
+    border-radius: 10px;
+    font-size: 13px;
+}
+.sold {
+    background: linear-gradient(90deg, var(--primary-color), var(--second-color));
+    color: white;
+    font-weight: 700;
+    font-size: 12px;
+    text-align: center;
+    margin-top: 10px;
+    width: 100%;
+    border-radius: 10px;
+}
+.rating {
+    display: flex;
+    align-items: center;
+    font-size: 16px;
+}
+.rating .rate {
+    font-weight: 600;
+    font-size: 20px;
+}
+.rating .no-rating {
+    color: #f5a623;
+    font-size: 10px;
+}
+
+.rating i{
+    color: #f5a623;
+}
+/* MORE-BUTTON */
+.more {
+    margin: 20px 0;
+    text-align: center;
+}
+.more-btn {
+    cursor: pointer;
+    color: var(--primary-color);
+    font-weight: 700;
+    padding: 8px 60px;
+    border: 2px solid var(--primary-color);
+    border-radius: 5px;
+    font-size: 14px;
+    background-color: white;
+    box-shadow: none;
+}
+.more-btn:hover {
+    background-color: var(--primary-color);
+    color: white;
+}
+.rating {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 14px;
+}
+
+.rating i.active {
+    color: #f5a623; /* màu vàng */
+}
+@media (max-width: 768px) {
+    .product-grid {
+        grid-template-columns: repeat(auto-fill, minmax(18%, 1fr));
+        gap: 5px
+    }
+    .price {
+        display: block;
+    }
+    .more-btn {
+        padding: 8px 20px;
+    }
+    .product-img {
+        height: 100px;
+    }
+}
+/*FOOTER*/
+.footer {
+    display: flex;
+}
+.company-infor {
+    padding: 0 20px;
+}
+.name {
+    color: var(--primary-color);
+    text-align: center;
+    font-size: 30px;
+}
+.social {
+    display: flex;
+    gap: 20px;
+    font-size: 30px;
+    justify-content: center;
+    align-items: center;
+}
+.social i {
+    color: #999;
+}
+.service{
+    padding: 15px 30px;
+    width: 90%;
+    color: white;
+    background-color: var(--primary-color);
+    border-radius: 0 8px 8px 0;
+}
+.service-col{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 8px;
+}
+.service-col a{
+    display: flex;
+    text-decoration: none;
+    color: white;
+}
+@media (max-width: 768px) {
+    .footer {
+        display: block;
+    }
+    .name {
+        padding-top: 10px;
+    }
+    .service {
+        width: 100%;
+        border-radius: 0px;
+        margin-top: 10px;
+    }
+}
+#category-title {
+    margin-top: 20px;
+    display: flex;
+    color: black;
+    text-decoration: none;
+}
+#category-title a {
+    color: black;
+    text-decoration: none;
+}
+/* Chi tiết đơn hàng */
+.order-section {
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #999;
+}
+/* validate du lieu */
+.form-group.error .form-control {
+    border-color: red;
+}
+
+.form-group.error label {
+    color: red;
+}
+.error-msg {
+    color: red;
+}
+.sent-review-btn:disabled{
+  background-color: #ccc;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+/* CUSTOMER-REVIEW */
+.review-stars {
+    color: #ccc;
+}
+.review-stars .active {
+    color: #f5a623;
+}
+.review-item p {
+    margin: 0;
+}
+.rating-date {
+    font-size: 13px;
+    color: #999;
+}
+.review-item {
+    margin-bottom: 20px;
+}
+#pagination{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+#pagination button{
+    align-items: center;
+    padding:8px 12px;
+    margin:4px;
+    border:none;
+    background:#eee;
+    cursor:pointer;
+}
+
+#pagination button.active{
+    background: var(--primary-color);
+    color:white;
+}

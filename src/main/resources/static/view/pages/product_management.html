@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+Chettan+2:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../assets/main.css">
+    <link rel="stylesheet" href="../../assets/sidebar.css">
+    <link rel="stylesheet" href="../../assets/admin.css">
+    <title>Trang quản trị</title>
+
+</head>
+<body data-page="product_management">
+    <div id="confirm-modal" class="modal">
+        <div class="modal-content">
+            <span>Bạn có chắc muốn xóa không?</span>
+            <div class="modal-actions">
+                <button id="confirm-yes">Xóa</button>
+                <button id="confirm-no">Hủy</button>
+            </div>
+        </div>
+    </div>
+    <div class="admin-page container-page">
+        <div id="admin-sidebar"></div>
+        <div>
+            <div class="admin-header standard">
+                <h3 class="admin-title">Sản phẩm</h3>
+                <div class="search">
+                    <input class="bi bi-search" id="search-input" type="text" placeholder="Bạn cần tìm gì?">
+                    <button id="search-btn" class="fa-solid fa-search"></button>    
+                </div>
+                <button class="btn-add-product btn-add">
+                    <i class="fa-solid fa-plus"></i>
+                    Thêm sản phẩm
+                </button>
+            </div>
+            <div class="product-list standard">
+                <div class="product-header">
+                    
+                </div>
+            </div>
+            <div id="pagination"></div>
+        </div>
+    </div>
+    <script src="../../assets/js/main.js"></script>
+    <script src="../../assets/js/admin.js"></script>
+    <script src="../../assets/js/product_management.js"></script>
+    <script src="../../assets/js/add_edit_product.js"></script>
+    <script src="../../assets/js/pagination.js"></script>
+</body>
+</html> 

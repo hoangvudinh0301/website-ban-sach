@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang chi tiết sản phẩm</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+Chettan+2:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../assets/main.css">
+    <link rel="stylesheet" href="../../assets/book_detail.css">
+</head>
+<body>
+    <div id="header"></div>
+    <div class="book-detail container-page">
+        <div class="product-img-box standard">
+            <div class="img-slider">
+                <button class="prev">
+                    <i class="fa-solid fa-chevron-left"></i>
+                </button>
+                <div class="slider-track">
+                </div>
+                <button class="next">
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
+            </div>
+            <div class="book-infor">
+                
+                
+            </div>
+        </div>
+        
+        <div class="book-detail-left">
+            <div class="shipping-info standard">
+                <h3>Thông tin vận chuyển</h3>
+                <div class="shipping-type">
+                    <i class="fa-solid fa-truck"></i>
+                    <span>Vận chuyển tiêu chuẩn</span>
+                </div>
+                <span class="shipping-fee">Phí vận chuyển tiêu chuẩn: <span style="font-weight: bold;">35.000đ</span></span>
+                
+            </div>
+            <div class="detail-infor-box standard">
+                <h3>Thông tin chi tiết</h3>
+                <div class="book-attribute-group">
+                    <label for="">Tên sản phẩm: </label>
+                    <span id="name"></span>
+                </div>
+                <div class="book-attribute-group">
+                    <label for="">Danh mục: </label>
+                    <span id="category"></span>
+                </div>
+                <div class="book-attribute-group">
+                    <label for="">Tác giả: </label>
+                    <span id="author"></span>
+                </div>
+                <div class="book-attribute-group">
+                    <label for="">Hình thức bìa: </label>
+                    <span id="cover"></span>
+                </div>
+                <div class="book-attribute-group">
+                    <label for="">Nhà xuất bản: </label>
+                    <span id="publisher"></span>
+                </div>
+                <div class="book-attribute-group">
+                    <label for="">Năm xuất bản: </label>
+                    <span id="year-of-publish"></span>
+                </div>
+                <div class="book-attribute-group">
+                    <label for="">Số trang: </label>
+                    <span id="no-pages"></span>
+                </div>
+                <div class="book-attribute-group">
+                    <label for="">Kích thước: </label>
+                    <span id="size"></span>
+                </div>
+                <div class="book-attribute-group">
+                    <label for="">Trọng lượng: </label>
+                    <span id="weight"></span>
+                </div>
+            </div>
+            <div class="description standard">
+                <h3>Mô tả sản phẩm</h3>
+                <article id="description">
+                    
+                </article>
+            </div>
+        </div>
+    </div>
+    <div class="customer-rate standard container-page">
+        <h3>Đánh giá sản phẩm</h3>
+        <div id="review-list">
+            
+        </div>
+    </div>
+    <div id="proposal"></div>
+    <div id="footer"></div>
+    <script src="../../assets/js/main.js"></script>
+    <script src="../../assets/js/book_detail.js"></script>
+    <script src="../../assets/js/proposal.js"></script>
+    <script src="../../assets/js/load_books.js"></script>
+</body>
+</html>

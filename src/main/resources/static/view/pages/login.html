@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+Chettan+2:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../assets/loginandregister.css">
+    <link rel="stylesheet" href="../../assets/main.css">
+    <title>Đăng nhập</title>
+</head>
+<body>
+    <div id="header" class="reset"></div>
+    <div class="container standard">
+        <h3>Đăng nhập</h3>
+        <form name="login" novalidate>
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" class="form-control error" id="email" placeholder="Nhập email" name="email" data-required data-email>
+                <small class="error-msg text-danger"></small>
+            </div>
+            <div class="form-group">
+                <label for="pwd">Mật khẩu:</label>
+                <input type="password" class="form-control error" id="pwd" placeholder="Nhập mật khẩu" name="pswd" data-required data-min="6">
+                <small class="error-msg text-danger"></small>
+            </div>
+            <a href="register.html">Quên mật khẩu?</a>
+            <button type="submit" class="btn">Đăng nhập</button>
+            <span>Bạn chưa có tải khoản?</span>
+            <a href="register.html">Đăng kí tại đây</a>
+        </form>
+        <span class="login-error">Tài khoản/mật khẩu không chính xác!</span>
+    </div>
+    <div id="footer"></div>
+    <script src="../../assets/js/main.js"></script>
+    <script src="../../assets/js/login.js"></script>
+    <script src="../../assets/js/validate.js"></script>
+</body>
+</html>

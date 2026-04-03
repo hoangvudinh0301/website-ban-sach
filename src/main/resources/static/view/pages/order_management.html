@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+Chettan+2:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../assets/main.css">
+    <link rel="stylesheet" href="../../assets/order.css">
+    <link rel="stylesheet" href="../../assets/sidebar.css">
+    <link rel="stylesheet" href="../../assets/admin.css">
+    <title>Trang quản trị</title>
+
+</head>
+<body data-page="order_management">
+    <div class="admin-page container-page">
+        <div id="admin-sidebar"></div>
+        <div>
+            <div class="admin-header standard">
+                <h3 class="admin-title">Đơn hàng</h3>
+            </div>
+            <div class="standard">
+                <div class="order-tabs">
+                    <button class="tab" data-status="all">Tất cả</button>
+                    <button class="tab active" data-status="PENDING">Chờ xác nhận</button>
+                    <button class="tab" data-status="WAIT_SHIPMENT">Chờ vận chuyển</button>
+                    <button class="tab" data-status="SHIPPING">Đang vận chuyển</button>
+                    <button class="tab" data-status="COMPLETED">Đã hoàn tất</button>
+                    <button class="tab" data-status="CANCELLED">Đã hủy</button>
+                </div>
+                <div class="order-list">
+                    
+                </div>
+
+            </div>
+            <div id="pagination"></div>
+        </div>
+    </div>
+    <script src="../../assets/js/main.js"></script>
+    <script src="../../assets/js/admin.js"></script>
+    <script src="../../assets/js/order_management.js"></script>
+</body>
+</html> 

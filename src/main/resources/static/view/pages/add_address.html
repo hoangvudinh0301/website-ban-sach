@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+Chettan+2:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="../../assets/main.css">
+    <link rel="stylesheet" href="../../assets/form.css">
+    <link rel="stylesheet" href="../../assets/sidebar.css">
+    <title>Địa chỉ nhận hàng</title>
+</head>
+<body data-page="address">
+    <div id="header"></div>
+    <div class="account-page container-page">
+        <div id="sidebar"></div>
+        <div class="content standard">
+            <h3>Địa chỉ nhận hàng</h3>
+            <form action="" name="account" novalidate>
+                
+                <div class="form-group">
+                    <label for="">Người nhận</label>
+                    <input type="text" id="name" class="form-control" placeholder="Nhập tên người nhận" data-required>
+                    <small class="error-msg text-danger"></small>
+                </div>
+                <div class="form-group">
+                    <label for="">Số điện thoại</label>
+                    <input type="text" id="phone" class="form-control" placeholder="Nhập số điện thoại" data-required>
+                    <small class="error-msg text-danger"></small>
+                    
+                </div>
+                <div class="form-group">
+                    <label for="">Tỉnh/Thành phố</label>
+                    <select id="province" class="form-control" data-required>
+                        <option value="">Chọn tỉnh/thành phố</option>
+                    </select>
+                    <small class="error-msg text-danger"></small>
+                </div>
+                <div class="form-group">
+                    <label for="">Quận/huyện</label>
+                    <select id="district" class="form-control" data-required>
+                        <option value="">Chọn quận/huyện</option>
+                    </select>
+                    <small class="error-msg text-danger"></small>
+                </div>
+                <div class="form-group">
+                    <label for="">Xã/phường</label>
+                    <select id="ward" class="form-control" data-required>
+                        <option value="">Chọn xã/phường</option>
+                    </select>
+                    <small class="error-msg text-danger"></small>
+                </div>
+                <div class="form-group">
+                    <label for="">Địa chỉ cụ thể</label>
+                    <input type="text" id="specific-address" class="form-control" placeholder="Nhập địa chỉ" data-required>
+                    <small class="error-msg text-danger"></small>
+                </div>
+                <button class="update-btn" id="add-address">Thêm</button>
+            </form>
+        </div>
+    </div>
+    <script src="../../assets/js/main.js"></script>
+    <script src="../../assets/js/add_address.js"></script>
+    <script src="../../assets/js/validate.js"></script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="../../assets/main.css">
+    <link rel="stylesheet" href="../../assets/orderandcart-item.css">
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+Chettan+2:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <title>Đặt hàng</title>
+</head>
+<body>
+    <div class="modal">
+        <div class="modal-content">
+            <h2>Thanh toán chuyển khoản</h2>
+            <div class="qr-box"></div>
+        </div>
+    </div>
+    <div id="header"></div>
+    <div class="order container-page">
+        <div class="order-address standard">
+            <h3>Địa chỉ giao hàng</h3>
+
+        </div>
+        <div class="standard">
+            <h3>Phương thức vận chuyển</h3>
+            <span>Giao hàng tiêu chuẩn</span>
+        </div>
+        <div class="standard">
+            <h3>Phương thức thanh toán</h3>
+            <div class="pay-method">
+                <div class="cod">
+                    <input type="radio" name="method" value="cod">
+                    <span>Thanh toán khi nhận hàng</span>
+                </div>
+                <div>
+                    <input type="radio" name="method" value="bank">
+                    <span>Thanh toán chuyển khoản</span>
+                </div>
+            </div>
+        </div>
+        <div class="note-box standard">
+            <h3>Ghi chú</h3>
+            <textarea id="order-note" placeholder="Nhập ghi chú cho đơn hàng của bạn..."></textarea>
+        </div>
+        <div class="order-items standard">
+            <h3>Chi tiết đơn hàng</h3>
+            <div class="cart-header">
+                <span>STT</span>
+                <span>Sản phẩm</span>
+                <span>Thành tiền</span>
+                <span>Số lượng</span>
+            </div>
+            <div class="item-list">
+                
+            </div>
+        </div>
+        <div class="order-bill standard">
+            <h3>Tổng quan đơn hàng</h3>
+        </div>
+    </div>
+    <script src="../../assets/js/main.js"></script>
+    <script src="../../assets/js/checkout.js"></script>
+</body>
+</html>

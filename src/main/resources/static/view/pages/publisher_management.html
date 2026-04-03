@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+Chettan+2:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../assets/main.css">
+    <link rel="stylesheet" href="../../assets/sidebar.css">
+    <link rel="stylesheet" href="../../assets/admin.css">
+    <link rel="stylesheet" href="../../assets/form.css">
+    <title>Quản lí nhà xuất bản</title>
+
+</head>
+<body data-page="publisher_management">
+    <div id="confirm-modal" class="modal">
+    <div class="modal-content">
+        <span>Bạn có chắc muốn xóa không?</span>
+        <div class="modal-actions">
+            <button id="confirm-yes">Xóa</button>
+            <button id="confirm-no">Hủy</button>
+        </div>
+    </div>
+    </div>
+    <div class="admin-page container-page">
+        <div id="admin-sidebar"></div>
+        <div>
+            <div class="admin-header standard">
+                <h3 class="admin-title">Nhà xuất bản</h3>
+            </div>
+            <div class="publisher-list standard">
+            </div>
+            <div class="standard">
+                <h3>Thêm nhà xuất bản</h3>
+                <form action="" name="publisher" novalidate>
+                    <div class="form-group">
+                        <label for="">Tên nhà xuất bản</label>
+                        <input type="text" id="publisher-name" class="form-control" placeholder="Nhập tên danh mục" data-required>
+                        <small class="error-msg text-danger"></small>
+                    </div>
+                    <button class="update-btn" id="add-publisher">Thêm</button>
+                </form>
+            </div>
+
+        </div>
+    </div>
+    <script src="../../assets/js/main.js"></script>
+    <script src="../../assets/js/admin.js"></script>
+    <script src="../../assets/js/validate.js"></script>
+    <script src="../../assets/js/publisher_management.js"></script>
+</body>
+</html> 

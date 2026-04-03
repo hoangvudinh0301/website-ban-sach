@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+Chettan+2:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../assets/loginandregister.css">
+    <link rel="stylesheet" href="../../assets/main.css">
+    <title>Đăng ký</title>
+</head>
+<body>
+    <div id="header"></div>
+    <div class="container standard">
+        <h3>Đăng kí</h3>
+        <form name="register" novalidate>
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" class="form-control" id="email" placeholder="Nhập email" name="email" data-required data-email>
+                <small class="error-msg text-danger"></small>
+            </div>
+            <div class="form-group">
+                <label for="pwd">Mật khẩu:</label>
+                <input type="password" class="form-control" id="pwd" placeholder="Nhập mật khẩu" name="pswd" data-required data-min="6">
+                <small class="error-msg text-danger"></small>
+            </div>
+            <div class="form-group">
+                <label for="pwd">Xác nhận mật khẩu:</label>
+                <input type="password" class="form-control" placeholder="Nhập lại mật khẩu" name="confirm-pswd" data-required data-confirm="pswd">
+                <small class="error-msg text-danger"></small>
+            </div>
+            <div class="form-check">
+                <label class="form-check-label">
+                    <input class="form-check-input" type="checkbox" name="remember"> Ghi nhớ
+                </label>
+            </div>
+            <small class="error-msg text-danger" id="register_error"></small>
+            <button type="submit" class="btn">Đăng kí</button>
+        </form>
+    </div>
+    <div id="footer"></div>
+    <script src="../../assets/js/main.js"></script>
+    <script src="../../assets/js/register.js"></script>
+    <script src="../../assets/js/validate.js"></script>
+</body>
+</html>

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+Chettan+2:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../assets/main.css">
+    <link rel="stylesheet" href="../../assets/sidebar.css">
+    <link rel="stylesheet" href="../../assets/admin.css">
+    <link rel="stylesheet" href="../../assets/form.css">
+    <title>Thêm sản phẩm</title>
+
+</head>
+<body data-page="product_management">
+    <div class="admin-page container-page">
+        <div id="admin-sidebar"></div>
+        <div>
+            <div class="admin-header standard">
+                <h3 class="admin-title">Thêm sản phẩm</h3>
+            </div>  
+            <div class="standard">
+
+                <form action="" name="product" novalidate>
+                    <div class="form-col">
+                        <div class="col-1">
+                            <div class="form-group">
+                                <label for="">Tên sản phẩm</label>
+                                <input type="text" id="name" class="form-control" placeholder="Nhập tên sản phẩm" data-required>
+                                <small class="error-msg text-danger"></small>
+                            </div>
+                            <div class="form-group">
+                                <label for="">Tác giả</label>
+                                <input type="text" id="author" class="form-control" placeholder="Nhập tác giả" data-required>
+                                <small class="error-msg text-danger"></small>
+                            </div>
+                            <div class="form-group">
+                                <label for="">Danh mục</label>
+                                <select id="category" class="form-control" data-required>
+                                </select>
+                                <small class="error-msg text-danger"></small>
+                            </div>
+                            <div class="form-group">
+                                <label for="">Giá gốc</label>
+                                <input type="text" id="price" class="form-control" placeholder="Nhập giá gốc" data-required>
+                                <small class="error-msg text-danger"></small>
+                            </div>
+                            <div class="form-group">
+                                <label for="">Giảm giá</label>
+                                <input type="text" id="discount" class="form-control" placeholder="Nhập phầm trăm giảm" data-required>
+                                <small class="error-msg text-danger"></small>
+                            </div>
+                            <div class="form-group">
+                                <label for="">Trọng lượng</label>
+                                <input type="text" id="weight" class="form-control" placeholder="Nhập trọng lượng" data-required>
+                                <small class="error-msg text-danger"></small>
+                            </div>
+                        </div>
+                        <div class="col-2">
+
+                            <div class="form-group">
+                                <label for="">Nhà xuất bản</label>
+                                <select id="publisher" class="form-control" data-required>
+                                    <option value="">Chọn nhà xuất bản</option>
+                                    <option value="NXB Trẻ">NXB Trẻ</option>
+                                </select>
+                                <small class="error-msg text-danger"></small>
+                            </div>
+                            <div class="form-group">
+                                <label for="">Năm xuất bản</label>
+                                <input type="text" id="year-of-publish" class="form-control" placeholder="Nhập năm xuất bản" data-required>
+                                <small class="error-msg text-danger"></small>
+                            </div>
+                            <div class="form-group">
+                                <label for="">Số trang</label>
+                                <input type="text" id="no-pages" class="form-control" placeholder="Nhập số trang" data-required>
+                                <small class="error-msg text-danger"></small>
+                            </div>
+                            <div class="form-group">
+                                <label for="">Kích thước</label>
+                                <input type="text" id="size" class="form-control" placeholder="Nhập kích thước dài x rộng" data-required>
+                                <small class="error-msg text-danger"></small>
+                            </div>
+                            <div class="form-group">
+                                <label for="">Hình thức bìa</label>
+                                <select id="cover" class="form-control" data-required>
+                                    <option value="Bìa cứng">Bìa cứng</option>
+                                    <option value="Bìa mềm">Bìa mềm</option>
+                                </select>
+                                <small class="error-msg text-danger"></small>
+                            </div>
+                            <div class="form-group">
+                                <label for="">Tồn kho</label>
+                                <input type="text" id="stock" class="form-control" placeholder="Nhập tồn kho" data-required>
+                                <small class="error-msg text-danger"></small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-group image-group">
+                        <label for="">Ảnh sản phẩm</label>
+                        <div class="image-upload">
+                            <input type="file" id="image" accept="image/*" multiple hidden>
+                            <label for="image" class="upload-box" id="uploadBox">
+                                <span class="upload-text">+ Thêm ảnh</span>
+                            </label>
+                            <div id="preview-container" class="preview-container"></div>
+                        </div>
+
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Mô tả</label>
+                        <textarea class="product-description" id="description" placeholder="Nhập mô tả sản phẩm"></textarea>
+                    </div>
+                    <button class="update-btn" id="add-product">Thêm</button>
+                </form>
+            </div>  
+        </div>
+    </div>
+    <script src="../../assets/js/main.js"></script>
+    <script src="../../assets/js/admin.js"></script>
+    <script src="../../assets/js/validate.js"></script>
+    <script src="../../assets/js/product_management.js"></script>
+    <script src="../../assets/js/add_edit_product.js"></script>
+</body>
+</html> 

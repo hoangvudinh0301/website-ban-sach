@@ -1,0 +1,155 @@
+
+.account-page {
+    display: grid;
+    grid-template-columns: 260px 1fr;
+    gap: 20px
+}
+/* cac dong dien thong tin */
+.form-group{
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    margin-bottom: 12px;
+    align-items: center;
+}
+.form-group label {
+    font-weight: 500;
+}
+.form-group input, select {
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+.form-group input:focus, select:focus {
+    border: 3px solid var(--second-color);
+}
+/* chon gioi tinh */
+.gender div {
+    display: flex;
+    gap: 20px;
+    color: #999;
+}
+/* nut cap nhat */
+.update-btn{
+    text-align: center;
+}
+.sent-review {
+    text-align: left;
+}
+.update-btn {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 8px 30px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    display: block;
+    margin: 10px auto;
+}
+.update-btn:hover {
+    opacity: 0.8;
+}
+.form-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+.image-upload {
+    width: 100%;
+    display: flex;
+    gap: 20px;
+}
+
+.upload-box {
+    width: 120px;
+    height: 120px;
+    border: 2px dashed #ccc;
+    border-radius: 8px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 15px;
+    transition: 0.3s;
+}
+
+.upload-box:hover {
+    border-color: #007bff;
+    color: #007bff;
+}
+
+.preview-container {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.preview-item {
+    position: relative;
+    border: 2px dashed #ccc;
+    width: 120px;
+    height: 120px;
+    text-align: center;
+}
+
+.preview-item img {
+    width: 80%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.remove-btn {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    background: red;
+    color: white;
+    border: none;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    font-size: 12px;
+    cursor: pointer;
+}
+.product-description{
+    min-height: 100px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    resize: vertical;
+    font-size: 14px;
+    transition: 0.2s;
+}
+.item-review img {
+    width: 100px;
+}
+.item-review {
+    padding: 10px;
+    margin-bottom: 20px;
+    display: grid;
+    grid-template-columns: 100px 1fr;
+    gap: 20px;
+    border-bottom: 1px solid #ccc;
+}
+.review {
+    margin-top: 20px;
+}
+.comment {
+    height: 120px;
+}
+@media (max-width: 768px) {
+    .sidebar {
+        width: 100%;
+    }
+    .account-page {
+        display: block;
+    }
+
+    .form-group {
+        grid-template-columns: 1fr;
+    }
+
+}
